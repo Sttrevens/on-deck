@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-content="/content/zimo.performance.json">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172b" />
+    <title>On Deck</title>
+  </head>
+  <body>
+    <main id="game" aria-label="On Deck">
+      <canvas id="world" aria-label="Stage and memories"></canvas>
+      <div class="screen-grain" aria-hidden="true"></div>
+      <div id="journey-progress" aria-hidden="true"><i></i></div>
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="On Deck">ON DECK<span>ZIMO</span></a>
+        <div id="chapter" class="chapter"></div>
+        <div class="scores"><span id="score">000000</span><small id="combo"></small></div>
+        <button id="pause" class="small-button" type="button" hidden>Pause</button>
+      </header>
+      <section id="story" aria-live="polite"><h2 id="story-title"></h2><p id="story-copy"></p></section>
+      <section id="interaction" hidden aria-label="Walk to the deck">
+        <span class="crosshair" aria-hidden="true"></span><p id="interaction-copy">Walk to the deck</p>
+        <div class="walk-help"><span><kbd>W A S D</kbd> Move</span><span id="look-hint">Click or drag to look</span></div>
+      </section>
+      <section id="left-hand" aria-label="Left hand controls" hidden>
+        <div class="hand-heading"><span>LEFT HAND</span><small id="action-hint"></small></div>
+        <div id="pad-grid" class="pad-grid" aria-label="Q W E / A S D / Z X C"></div>
+        <div class="challenge"><p id="challenge-copy"></p><div id="challenge-keys"></div><div class="timer-track"><div id="challenge-timer"></div></div></div>
+      </section>
+      <section id="rhythm" aria-label="Right hand rhythm" hidden>
+        <div class="rhythm-title"><span>KEEP THE BEAT</span><small>RIGHT HAND · ← →</small></div>
+        <div class="lane-bed" id="lane-bed"><div id="lane-lines"></div><div id="notes"></div><div class="hit-line"></div><div id="catcher"></div></div>
+        <div class="rhythm-foot"><span>← → CATCH</span><b id="beat-feedback"></b></div>
+      </section>
+      <div id="gate-feedback" role="status"></div>
+      <div id="fade" aria-hidden="true"></div>
+      <section id="overlay" class="overlay" aria-labelledby="overlay-title">
+        <div class="overlay-content">
+          <h1 id="overlay-title">On <em>Deck</em></h1>
+          <p class="eyebrow">TWO HANDS · ONE SET</p>
+          <p id="overlay-copy">Right hand holds the set. Left hand plays the memories.</p>
+          <button id="primary" class="primary-button" type="button" disabled>Loading…</button>
+          <div id="start-help" class="start-help"><p><kbd>E</kbd> Stand · <kbd>W A S D</kbd> Walk · Drag to look</p><small>← → Platter · QWE / ASD / ZXC Pads · 6:40 mix by Zimo</small></div>
+          <div class="settings"><label>Volume <input id="volume" type="range" min="0" max="100" value="70" aria-label="Volume"></label><label><input id="usb" type="checkbox"> USB controller</label><label><input id="reduce-motion" type="checkbox"> Reduced motion</label></div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

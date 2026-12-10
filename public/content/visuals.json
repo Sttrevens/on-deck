@@ -1,0 +1,166 @@
+{
+  "crowdCast": "modern",
+  "memoryRatio": 0.55,
+  "assets": {
+    "stage.deck": {
+      "source": "procedural",
+      "factory": "deck"
+    },
+    "classroom.desk": {
+      "source": "procedural",
+      "factory": "desk"
+    },
+    "classroom.phone": {
+      "source": "procedural",
+      "factory": "phone"
+    },
+    "classroom.headphones": {
+      "source": "procedural",
+      "factory": "wires"
+    },
+    "teacher": {
+      "source": "procedural",
+      "factory": "teacher"
+    },
+    "player": {
+      "source": "procedural",
+      "factory": "person",
+      "params": {
+        "color": 5602705,
+        "style": "student"
+      }
+    },
+    "companion": {
+      "source": "procedural",
+      "factory": "person",
+      "params": {
+        "color": 4549008,
+        "style": "student"
+      }
+    },
+    "crowd.person": {
+      "source": "procedural",
+      "factory": "person",
+      "params": {
+        "color": 5764739,
+        "signature": false
+      }
+    },
+    "wave.lower": {
+      "source": "procedural",
+      "factory": "wave",
+      "params": {
+        "color": 6944220
+      }
+    },
+    "wave.upper": {
+      "source": "procedural",
+      "factory": "wave",
+      "params": {
+        "color": 16740244
+      }
+    }
+  },
+  "cameras": {
+    "deck": {
+      "position": [
+        0,
+        2.63,
+        -1.22
+      ],
+      "yaw": 0,
+      "fov": 62,
+      "lookDown": 2.25
+    },
+    "applause": {
+      "position": [
+        0,
+        2.63,
+        -1.22
+      ],
+      "yaw": -38,
+      "fov": 58,
+      "lookDown": 1.4
+    },
+    "empty": {
+      "position": [
+        0,
+        2.63,
+        -1.22
+      ],
+      "yaw": 55,
+      "fov": 58,
+      "lookDown": 1.4
+    },
+    "arrival": {
+      "position": [
+        0,
+        2.63,
+        -3.2
+      ],
+      "yaw": 0,
+      "fov": 65,
+      "lookDown": 1.3
+    },
+    "duet": {
+      "position": [
+        0,
+        2.63,
+        -1.22
+      ],
+      "yaw": 38,
+      "fov": 68,
+      "lookDown": 1.1
+    }
+  },
+  "fallbacks": {
+    "stage.deck": {
+      "factory": "deck"
+    },
+    "classroom.desk": {
+      "factory": "desk"
+    },
+    "classroom.phone": {
+      "factory": "phone"
+    },
+    "classroom.headphones": {
+      "factory": "wires"
+    },
+    "teacher": {
+      "factory": "teacher"
+    },
+    "player": {
+      "factory": "person",
+      "params": {
+        "color": 5602705,
+        "style": "student"
+      }
+    },
+    "companion": {
+      "factory": "person",
+      "params": {
+        "color": 4549008,
+        "style": "student"
+      }
+    },
+    "crowd.person": {
+      "factory": "person",
+      "params": {
+        "color": 5764739,
+        "signature": false
+      }
+    },
+    "wave.lower": {
+      "factory": "wave",
+      "params": {
+        "color": 6944220
+      }
+    },
+    "wave.upper": {
+      "factory": "wave",
+      "params": {
+        "color": 16740244
+      }
+    }
+  }
+}
